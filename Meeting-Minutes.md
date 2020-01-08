@@ -10,8 +10,7 @@
 
 ### Actions Items:
 
-* Create a recurring event for the meeting
-* Create a dedicated hangout link
+* Creation of a recurring event for the meeting with a dedicated hangout link
 
 
 
