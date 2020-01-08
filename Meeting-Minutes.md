@@ -1,15 +1,14 @@
-# Minutes
 
 ## 07/01/2020
 
-Agenda Items:
+###Agenda Items:
 
 * Discussion about outline for next meetings. 
   * Proposal: Round-table on PRs + 1 Technical presentation slot of 30' minutes
 * Discussion about renaming the issues mailing lists in "community"
 * Round-table on opened PRs and open issues towards the 0.9RC
 
-Actions Items:
+###Actions Items:
 
 * Create a recurring event for the meeting
 * Create a dedicated hangout link
