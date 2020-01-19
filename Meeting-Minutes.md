@@ -1,16 +1,27 @@
+## 28/01/2020
+Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
+
+
+## 21/01/2020
+Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
+
+
+## 14/01/2020
+* Ran out of time because of confcall problems. Due to this, decided to switch back to Zoom (link in #general on Slack).
 
 ## 07/01/2020
 
-### Agenda Items:
+### Minutes:
 
 * Discussion about outline for next meetings. 
-  * Proposal: Round-table on PRs + 1 Technical presentation slot of 30' minutes
+  * Proposal: 1 Technical presentation slot of 30 minutes (20 mins presentation + 10 min questions) + Round-table on PRs and other actions
 * Discussion about renaming the "issues" mailing lists in "discussions"
 * Round-table on opened PRs and open issues towards the 0.9RC
 
-### Actions Items:
+### Actions:
 
 * Creation of a recurring event for the meeting with a dedicated hangout link
-
+* Create (in advance) a shared agenda for the weekly meeting
+* Promote the participation to the project from students and other people involved
 
 
