@@ -1,9 +1,10 @@
 ## 28/01/2020
-Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
+Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
 
 
 ## 21/01/2020
-Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
+Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
+(slides available on Google Drive)
 
 
 ## 14/01/2020
