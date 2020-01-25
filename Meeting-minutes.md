@@ -1,9 +1,9 @@
 ## 28/01/2020
-Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
+* (scheduled) Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
 
 
 ## 21/01/2020
-Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
+* Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
 (slides available on Google Drive)
 
 
@@ -11,8 +11,6 @@ Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic
 * Ran out of time because of confcall problems. Due to this, decided to switch back to Zoom (link in #general on Slack).
 
 ## 07/01/2020
-
-### Minutes:
 
 * Discussion about outline for next meetings. 
   * Proposal: 1 Technical presentation slot of 30 minutes (20 mins presentation + 10 min questions) + Round-table on PRs and other actions
