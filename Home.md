@@ -1,4 +1,4 @@
-Minimal Polycube resources
+Minimal Polycube resources:
 
 * Official documentation on [ReadTheDocs](https://polycube-network.readthedocs.io/en/latest/)
 
