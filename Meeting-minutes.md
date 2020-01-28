@@ -8,7 +8,7 @@
 
 ## 21/01/2020
 * Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
-(slides available on Google Drive)
+([Slides](https://drive.google.com/file/d/100vACYGR-3fPoTjTO6kzfNu0rHn-_r1c/view?usp=sharing))
 
 
 ## 14/01/2020
