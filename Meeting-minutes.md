@@ -15,7 +15,7 @@
 
 
 ## 14/01/2020
-* Ran out of time because of confcall problems. Due to this, decided to switch back to Zoom (link in #general on Slack).
+* Ran out of time because of confcall problems. Due to this, decided to switch back to Zoom (link in [#general](https://polycube-network.slack.com/archives/CDRAXCF9U) on Slack).
 
 ## 07/01/2020
 
