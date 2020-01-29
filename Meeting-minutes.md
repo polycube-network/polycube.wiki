@@ -3,7 +3,11 @@
 
 
 ## 28/01/2020
-* (scheduled) Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes
+*  Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes ([Slides](https://drive.google.com/open?id=17AydBdZqxRG-q4_BevGl_eV4im7WFpi6))
+* Discussions around:
+   * Quantify the effort in Polycubed Web Server to support plain text formato to support metrics scraping. (Alex, Michel, Giuseppe)
+   * CI Hardening: 
+     * Fix Master branch build and Docker problem (Alex, Michel)
 
 
 ## 21/01/2020
