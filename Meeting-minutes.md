@@ -5,7 +5,7 @@
 *  Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes ([Slides](https://drive.google.com/open?id=17AydBdZqxRG-q4_BevGl_eV4im7WFpi6))
 * Discussions around:
    * Quantify the effort in Polycubed Web Server to support plain text formato to support metrics scraping.
-   **Action**: Analysis of performance cost (Alex, Michel, Giuseppe)
+   ( **Action**: Alex, Michel, Giuseppe)
    * CI Hardening: 
      * Fix Master branch build and Docker problem (**Action:** Alex, Michel)
 
