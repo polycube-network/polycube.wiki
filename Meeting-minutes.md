@@ -1,5 +1,8 @@
+## 25/02/2020
+* Presentation (planned): Raffaele Trani, Network Service Mesh
+
 ## 04/02/2020
-* (scheduled) Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes
+* Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes
 
 ## 28/01/2020
 *  Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes ([Slides](https://drive.google.com/open?id=17AydBdZqxRG-q4_BevGl_eV4im7WFpi6))
