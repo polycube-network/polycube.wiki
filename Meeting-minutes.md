@@ -4,6 +4,7 @@
 
 ## 25/02/2020
 * General discussion about the governance of Polycube: how to evolve this project and transform into in an open-community, with many collaborators.
+* Yunsong proposes the creation of an export plugin for Telegram (e.g., Polycube metrics can be exported to Telegram, and the plug-in could be listed among the Telegram plugins)
 
 ## 04/02/2020
 * Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes
