@@ -1,5 +1,9 @@
-## 25/02/2020
+## 3/03/2020
 * Presentation (planned): Raffaele Trani, Network Service Mesh
+* Presentation (planned): Riccardo Rusca, Packetcapture service
+
+## 25/02/2020
+* General discussion about the governance of Polycube: how to evolve this project and transform into in an open-community, with many collaborators.
 
 ## 04/02/2020
 * Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes
