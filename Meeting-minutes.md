@@ -2,17 +2,17 @@
 * Presentation (planned): Raffaele Trani, Network Service Mesh
 
 ## 3/03/2020
-* Presentation: Riccardo Rusca, Packetcapture service [Slides](https://drive.google.com/file/d/10JGhrEnY3jS-Ozjqm3URmqlsImXASnm7/view?usp=sharing)
+* Presentation: Riccardo Rusca, Packetcapture service - [Slides](https://drive.google.com/file/d/10JGhrEnY3jS-Ozjqm3URmqlsImXASnm7/view?usp=sharing)
 
 ## 25/02/2020
 * General discussion about the governance of Polycube: how to evolve this project and transform into in an open-community, with many collaborators.
 * Yunsong proposes the creation of an export plugin for Telegraf (e.g., Polycube metrics can be exported to Telegraf, and the plug-in could be listed among the Telegraf plugins). This is coming at least for Prometheus, with the support for Openmetrics format.
 
 ## 04/02/2020
-* Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes [Slides](https://drive.google.com/file/d/1NAw_I6sJXy2Dt1HUXRegvtiU0AJSurXR/view?usp=sharing)
+* Presentation: Stefano Galantino, Performance benchmarking of different CNI for Kubernetes - [Slides](https://drive.google.com/file/d/1NAw_I6sJXy2Dt1HUXRegvtiU0AJSurXR/view?usp=sharing)
 
 ## 28/01/2020
-*  Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes ([Slides](https://drive.google.com/open?id=17AydBdZqxRG-q4_BevGl_eV4im7WFpi6))
+*  Presentation: Giuseppe Ognibene, Introducing the support of Prometheus-OpenMetrics for existing Cubes - [Slides](https://drive.google.com/open?id=17AydBdZqxRG-q4_BevGl_eV4im7WFpi6)
 * Discussions around:
    * Quantify the effort in Polycubed Web Server to support plain text formato to support metrics scraping.
    (**Action**: Alex, Michel, Giuseppe)
@@ -20,8 +20,7 @@
      * Fix Master branch build and Docker problem (**Action:** Alex, Michel)
 
 ## 21/01/2020
-* Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes
-([Slides](https://drive.google.com/file/d/100vACYGR-3fPoTjTO6kzfNu0rHn-_r1c/view?usp=sharing))
+* Presentation: Michel Sciortino, Context-aware reconfiguration of network traffic monitoring probes - [Slides](https://drive.google.com/file/d/100vACYGR-3fPoTjTO6kzfNu0rHn-_r1c/view?usp=sharing)
 
 
 ## 14/01/2020
