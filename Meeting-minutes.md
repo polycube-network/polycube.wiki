@@ -2,7 +2,7 @@
 * Presentation (planned): Raffaele Trani, Network Service Mesh
 
 ## 3/03/2020
-* Presentation: Riccardo Rusca, Packetcapture service - [Slides](https://drive.google.com/file/d/10JGhrEnY3jS-Ozjqm3URmqlsImXASnm7/view?usp=sharing)
+* Presentation: Riccardo Rusca, Packetcapture service - [Slides](https://drive.google.com/file/d/10LUr8pLUYGwnaXpRuAuC46lStaF5fiDr/view?usp=sharing)
 
 ## 25/02/2020
 * General discussion about the governance of Polycube: how to evolve this project and transform into in an open-community, with many collaborators.
