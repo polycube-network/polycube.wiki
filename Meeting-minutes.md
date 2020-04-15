@@ -1,8 +1,8 @@
 ## 14/04/2020
 * Presentation: Riccardo Marchi, Automatic translation of P4 services to Polycube services [Slides](https://drive.google.com/open?id=11UucdXXl0Yo9QnJIx6WL-tCCluix9OE6)
 
-## 10/03/2020
-* Presentation (planned): Raffaele Trani, Network Service Mesh
+## 7/04/2020
+* Presentation: Davide Giorgio, Introducing HATEOS support in Polycube
 
 ## 3/03/2020
 * Presentation: Riccardo Rusca, Packetcapture service - [Slides](https://drive.google.com/file/d/10LUr8pLUYGwnaXpRuAuC46lStaF5fiDr/view?usp=sharing)
