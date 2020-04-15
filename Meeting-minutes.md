@@ -1,5 +1,5 @@
 ## 14/04/2020
-* Presentation: Riccardo Marchi, Automatic translation of P4 services to Polycube services [Slides](https://drive.google.com/open?id=11UucdXXl0Yo9QnJIx6WL-tCCluix9OE6)
+* Presentation: Riccardo Marchi, Automatic translation of P4 services to Polycube services - [Slides](https://drive.google.com/open?id=11UucdXXl0Yo9QnJIx6WL-tCCluix9OE6)
 
 ## 7/04/2020
 * Presentation: Davide Giorgio, Introducing HATEOS support in Polycube
